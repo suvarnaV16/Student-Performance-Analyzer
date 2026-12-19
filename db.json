@@ -1,0 +1,213 @@
+{
+  "users": [
+    {
+      "studentId": "101",
+      "password": "rakesh",
+      "className": "15",
+      "college": "sicet",
+      "subjects": [
+        "c",
+        "c++",
+        "java",
+        "python"
+      ],
+      "marks": {
+        "java": 89,
+        "python": 38,
+        "c": 52,
+        "c++": 74
+      },
+      "marksHistory": [],
+      "id": "kQCkQ26Rexk"
+    },
+    {
+      "studentId": "102",
+      "password": "rakesh",
+      "className": "15",
+      "college": "sicet",
+      "subjects": [
+        "c",
+        "c++",
+        "java",
+        "python"
+      ],
+      "marks": {
+        "java": 59,
+        "python": 78,
+        "c": 42,
+        "c++": 64
+      },
+      "marksHistory": [],
+      "id": "8zQJlNTU2d0"
+    },
+    {
+      "studentId": "103",
+      "password": "rakesh",
+      "className": "15",
+      "college": "sicet",
+      "subjects": [
+        "c",
+        "c++",
+        "java",
+        "python"
+      ],
+      "marks": {},
+      "marksHistory": [],
+      "id": "lvhxABm6Pow"
+    },
+    {
+      "studentId": "104",
+      "password": "rakesh",
+      "className": "15",
+      "college": "sicet",
+      "subjects": [
+        "c",
+        "c++",
+        "java",
+        "python"
+      ],
+      "marks": {
+        "java": 39,
+        "python": 58,
+        "c": 12,
+        "c++": 34
+      },
+      "marksHistory": [],
+      "id": "Kva94hE7J1k"
+    },
+    {
+      "studentId": "105",
+      "password": "rakesh",
+      "className": "15",
+      "college": "sicet",
+      "subjects": [
+        "c",
+        "c++",
+        "java",
+        "python"
+      ],
+      "marks": {
+        "java": 49,
+        "python": 25,
+        "c": 45,
+        "c++": 85
+      },
+      "marksHistory": [
+        {
+          "date": "2026-04-29",
+          "marks": {
+            "java": 45
+          }
+        },
+        {
+          "date": "2026-04-29",
+          "marks": {
+            "java": 45,
+            "python": 67
+          }
+        },
+        {
+          "date": "2026-04-29",
+          "marks": {
+            "c": 45,
+            "c++": 85,
+            "python": 25,
+            "java": 49
+          }
+        }
+      ],
+      "id": "CwgxGsye_Tc"
+    },
+    {
+      "studentId": "110",
+      "password": "rakesh",
+      "className": "16",
+      "college": "siiet",
+      "subjects": [
+        "c",
+        "c++",
+        "java",
+        "python"
+      ],
+      "marks": {
+        "c": 12,
+        "c++": 32,
+        "java": 45,
+        "python": 34
+      },
+      "marksHistory": [
+        {
+          "date": "2026-04-29",
+          "marks": {
+            "c": 12,
+            "c++": 32,
+            "java": 45,
+            "python": 34
+          }
+        }
+      ],
+      "id": "appCBaZnuSw"
+    },
+    {
+      "studentId": "111",
+      "password": "rakesh",
+      "className": "16",
+      "college": "siiet",
+      "subjects": [
+        "c",
+        "c++",
+        "java",
+        "python"
+      ],
+      "marks": {
+        "c": 44,
+        "c++": 65,
+        "python": 87,
+        "java": 89
+      },
+      "marksHistory": [
+        {
+          "date": "2026-04-29",
+          "marks": {
+            "c": 44,
+            "c++": 65,
+            "python": 87,
+            "java": 89
+          }
+        }
+      ],
+      "id": "XCG8VcRsunE"
+    },
+    {
+      "studentId": "Rakesh",
+      "password": "rakesh",
+      "className": "16",
+      "college": "siiet",
+      "subjects": [
+        "c",
+        "c+",
+        "java",
+        "python"
+      ],
+      "marks": {
+        "c": 99,
+        "java": 99,
+        "c+": 99,
+        "python": 99
+      },
+      "marksHistory": [
+        {
+          "date": "2026-04-29",
+          "marks": {
+            "c": 99,
+            "java": 99,
+            "c+": 99,
+            "python": 99
+          }
+        }
+      ],
+      "id": "Blz5o3sB6Ao"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
